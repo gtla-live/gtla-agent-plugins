@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "gtla-airspace-signals",
+  "version": "1.2.0",
+  "description": "Read-only 58-county California airspace intelligence and QuietSky noise scoring: 14 hosted Streamable-HTTP MCP tools + 3 skills for pursuits, wildfire response latency, Title 21 CNEL quietness, and 22 California airports.",
+  "author": {
+    "name": "GTLA Productions, Inc.",
+    "email": "signals@gtla.live",
+    "url": "https://gtla.live/signals"
+  },
+  "homepage": "https://gtla.live/signals/docs",
+  "repository": "https://github.com/gtla-live/gtla-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "gtla",
+    "quietsky",
+    "california",
+    "los-angeles",
+    "airspace",
+    "helicopter",
+    "ads-b",
+    "wildfire",
+    "insurance",
+    "utility",
+    "acoustics",
+    "cnel",
+    "title-21",
+    "oitc",
+    "proptech",
+    "real-estate",
+    "film-production",
+    "ceqa",
+    "airport-noise",
+    "read-only"
+  ]
+}

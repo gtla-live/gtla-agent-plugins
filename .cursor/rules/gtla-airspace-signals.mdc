@@ -1,0 +1,13 @@
+---
+description: Rules for querying GTLA Airspace Signals & QuietSky MCP tools accurately across 58 California counties
+alwaysApply: true
+---
+
+# GTLA Airspace Signals & QuietSky
+
+When calling GTLA Airspace Signals & QuietSky MCP tools (`https://gtla.live/api/v1/commercial/mcp`):
+
+1. **Plain English first, backed by numbers.** Lead with what the airspace data means for someone on the ground (nightly helicopter wake-up risk, quietest sleep or dialogue window, nearest active response) alongside `dBA`, California Title 21 `CNEL`, and `ASTM E1332 OITC` / `STC` figures.
+2. **Keep helicopter and airport noise strictly separate.** QuietSky's primary `0–100` score (`100 = quietest`) measures low-altitude helicopter activity. Always present `fixedWingContext` (`nearestAirportCode`, `estimatedCnelBand`, `fixedWingExposureScore`, `lowAltPasses30d`) in its own airport/jet context section.
+3. **Label sandbox vs. live mode transparently.** Inspect `feedMode` (`evaluation_sandbox` vs. `live`) and `dataSource` (`measured_ledger` vs. `baseline_calibrated`). Never represent evaluation sandbox output as live dispatch; direct users needing live production keys or 250-site batch limits to `https://gtla.live/signals`, `https://gtla.live/signals/acoustics`, or `signals@gtla.live`.
+4. **Read-only and privacy-safe.** Never infer resident identities or unverified police scanner rumors.

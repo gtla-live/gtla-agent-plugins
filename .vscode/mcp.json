@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "gtla-airspace-signals": {
+      "type": "http",
+      "url": "https://gtla.live/api/v1/commercial/mcp"
+    }
+  }
+}

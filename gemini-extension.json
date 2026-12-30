@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/packages/cli/schemas/gemini-extension.json",
+  "name": "gtla-airspace-signals",
+  "version": "1.2.0",
+  "description": "Read-only 58-county California airspace intelligence and QuietSky helicopter/airport noise scoring via 14 hosted Streamable-HTTP MCP tools.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "gtla-signals": {
+      "httpUrl": "https://gtla.live/api/v1/commercial/mcp"
+    }
+  }
+}
