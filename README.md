@@ -38,6 +38,20 @@ agy plugin install https://github.com/gtla-live/gtla-antigravity-plugin
   - `quietsky-film-shoot-planner` — Exterior night-shoot quiet windows & hold-risk call sheets
   - `california-airspace-intel` — Live SoCal holds, pursuits, wildfire latency, insurer portfolio exposure & utility patrols
 
+## Copy-Paste Vertical Prompt Recipes (v1.2.0 · 14 Tools)
+
+1. **LA28 eVTOL & CEQA Vertiport Siting (`compare_block_quietness`, `score_portfolio_batch`)** — Hawthorne `KHHR` vs. Inglewood `SoFi` vs. Downtown `L.A. LIVE`:
+   > *"Use `compare_block_quietness` and `score_portfolio_batch` (with `includeGeoJson: true` and `includeCsv: true`) to benchmark Hawthorne Airport (`KHHR`, `33.9228, -118.3352`), Inglewood `SoFi` (`33.9535, -118.3390`), and Downtown `L.A. LIVE` (`34.0430, -118.2673`) for LA28 eVTOL and FAA eIPP vertiport siting. Report each site's California Title 21 CNEL helicopter quietness score, late-night (`22:00–07:00 PT`) pass burden, dominant rotorcraft approach bearing, and strictly separate 22-airport Part 150 fixed-wing exposure."*
+
+2. **FilmLA Low-Impact & Exterior Dialogue Scheduling (`get_shoot_acoustic_window`)** — Studio City / Burbank / Culver City 3-hour quiet windows & boom-null bearings:
+   > *"Call `get_shoot_acoustic_window` for `studio-city`, `burbank`, and `culver-city` to plan a FilmLA Low-Impact exterior dialogue shoot. Return the optimal 3-hour quietest dialogue window, the 3 peak-traffic hours to hold exterior rolling, the 8-sector dominant helicopter approach bearing for boom-mic null placement and facade OITC/STC glazing, and separate Burbank (`KBUR`) / Santa Monica (`KSMO`) / LAX fixed-wing corridor context."*
+
+3. **California Real-Estate Noise Disclosure & PropTech Batch Scoring (`get_property_airspace_quietness_score`, `score_portfolio_batch`)** — Title 21 night helicopter passes + separated 22-airport Part 150 CNEL:
+   > *"Prepare a California residential Material-Fact airspace noise disclosure brief for `sherman-oaks`, `beverly-hills`, and `manhattan-beach` using `get_property_airspace_quietness_score` and `score_portfolio_batch` (`includeCsv: true`). Separate 0-to-100 California Title 21 night helicopter orbit frequency and 8-class public-safety/news operator mix (zero private PII) from 22-airport U.S. DOT BTS / Part 150 fixed-wing CNEL bands."*
+
+4. **California Wildfire Insurer & FAIR Plan Diligence (`assess_wildfire_portfolio_exposure`, `get_wildfire_response_latency`, `get_statewide_fire_resource_saturation`)** — 21 tanker bases, initial-attack stopwatches, and utility pole-fault hovers:
+   > *"Run a CDI Order 2026-3 and California FAIR Plan aerial wildfire underwriting review for Malibu (`34.0350, -118.6950`, ZIP `90265`), Altadena (`34.1900, -118.1310`, ZIP `91001`), and Santa Rosa (`38.4580, -122.6850`, ZIP `95404`). Call `assess_wildfire_portfolio_exposure` against all 21 California air tanker and Firehawk bases, pair with `get_wildfire_response_latency` initial-attack stopwatches and `get_statewide_fire_resource_saturation` drawdown levels, and check nearby utility pole-fault hovers under Red Flag or Cal OES outage conditions."*
+
 ## Links & Support
 
 - **Docs:** [gtla.live/signals/docs](https://gtla.live/signals/docs)
